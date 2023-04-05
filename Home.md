@@ -2,9 +2,11 @@ Hi, This is SmokingPC(Roy Wang).
 
 In my job, we've suffered that there is no open source NVMe driver for windows.
 
-So I built this project.
+So I built project Glendronach.
 
-# Project Glendronach is a OPEN SOURCE driver, Licensed by MIT license.
+My driver in Glendronach is "SpcNVMe".
+
+# SpcNVMe is a OPEN SOURCE driver, Licensed by MIT license.
 # Please keep my id and name as "original author" in source code if use this code.
 
 This is a Storport Miniport driver, and doesn't support Win7 SP1 and older windows ver.
