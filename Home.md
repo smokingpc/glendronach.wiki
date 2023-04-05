@@ -7,8 +7,8 @@ So I built project Glendronach.
 My driver in Glendronach is "SpcNVMe".
 
 # SpcNVMe is a OPEN SOURCE driver, Licensed by MIT license.
+# It is built according NVMe v1.0 and v1.3 spec.
 # Please keep my id and name as "original author" in source code if use this code.
-# SpcNVMe is built according NVMe v1.0 and v1.3 spec.
 
 This is a Storport Miniport driver, and doesn't support Win7 SP1 and older windows ver.
 
