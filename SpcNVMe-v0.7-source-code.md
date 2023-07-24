@@ -8,8 +8,6 @@ v0.7 is first "workable" version of spcnvme.
 
 Profiled by fio , it works fine.
 
-Performance is almost same as windows built-in stornvme.sys.
-
 
 
 Cheers!
